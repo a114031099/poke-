@@ -639,3 +639,161 @@
   <script src="./script.js"></script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>訂購方式與門市資訊｜poke健康餐</title>
+  <meta name="description" content="加入 poke健康餐 LINE 官方帳號線上點餐，查看營業時間、店面地址、外送免運門檻與常見問題。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-logo">POKE<span>健康餐</span></a>
+      <button class="menu-toggle" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="主要導覽">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link">首頁</a></li>
+          <li><a href="./team.html" class="nav-link">主菜</a></li>
+          <li><a href="./services.html" class="nav-link">配菜</a></li>
+          <li><a href="./contact.html" class="nav-link active" aria-current="page">訂購方式</a></li>
+        </ul>
+        <a href="https://line.me/R/ti/p/@yourpokeid" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta">LINE 立即訂餐</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>線上訂購與門市資訊</h1>
+        <p class="banner-desc">透過 LINE 官方帳號直接點餐，免排隊、零外送平台加價，自取最快 10 分鐘取餐！</p>
+      </div>
+    </section>
+
+    <!-- LINE 主行動區 -->
+    <section class="section">
+      <div class="container">
+        <div class="card line-order-box">
+          <div class="line-order-text">
+            <span class="eyebrow">官方 LINE 自助點餐</span>
+            <h2>加入好友，30 秒完成訂餐</h2>
+            <p>點擊下方按鈕或使用手機掃描 QR Code 加入官方帳號，點選圖文選單「我要點餐」，即可自由選擇基底、主菜、配菜與取餐時間。</p>
+            <a href="https://line.me/R/ti/p/@yourpokeid" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">開啟 LINE 官方帳號訂餐</a>
+            <p class="line-id-note">LINE 官方 ID：<strong>@yourpokeid</strong></p>
+          </div>
+          <div class="line-qr-box">
+            <img src="https://placehold.co/220x220/2E7D5B/FFFFFF?text=LINE+QR+Code" alt="poke健康餐 LINE 官方帳號 QR Code" width="220" height="220">
+            <p>手機掃碼立即加好友</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 門市與外送資訊 -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>門市營業與外送須知</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card info-card">
+            <h3>🕒 營業時間與取餐</h3>
+            <p><strong>週一至週日：</strong>11:00 – 20:00<br>（最後點餐時間 19:45）</p>
+            <p class="info-sub">線上預訂自取約 10–15 分鐘即可取餐，尖峰時段建議提早下單。</p>
+          </article>
+          <article class="card info-card">
+            <h3>📍 門市地址與交通</h3>
+            <p><strong>台北市文山區健康路 123 號 1 樓</strong></p>
+            <p class="info-sub">捷運站步行約 5 分鐘，門口備有臨停取餐區。</p>
+          </article>
+          <article class="card info-card">
+            <h3>🛵 外送門檻與付款</h3>
+            <p><strong>外送門檻：</strong>3 公里內滿 $500 免運<br><strong>付款方式：</strong>LINE Pay、現金、街口支付</p>
+            <p class="info-sub">未滿 $500 亦可透過 LINE 預訂門市自取，免收平台服務費。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ 手風琴 -->
+    <section class="section">
+      <div class="container faq-container">
+        <div class="section-header">
+          <h2>常見問題 FAQ</h2>
+          <p>訂餐前有疑問？點擊問題快速查看解答</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>醬汁可以分開裝，或客製化「少醬／不要洋蔥」嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>可以！在 LINE 點餐系統中，每個餐點都有「醬汁分裝」勾選項目與備註欄，若對特定食材（如堅果、洋蔥、生食）忌口，皆可於備註說明。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>生食級魚類外帶回家，建議多久內食用完畢？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>為確保最佳鮮度與食安，含生食級鮭魚、鮪魚或干貝的餐點建議於取餐後 <strong>1 小時內</strong> 食用完畢；若無法立即食用，請務必冷藏保存。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>公司會議或社團團購（10 份以上）需要提前多久預約？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>10 份以上團體訂單建議於 <strong>前一天 18:00 前</strong> 透過 LINE 官方帳號私訊預約，我們會為您保留產能並準時外送，滿 $2,000 再享團購專屬折扣。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>有提供全素或蛋奶素選項嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>有的！您可以直接點選「基本碗 $129」（不含肉類主菜），搭配綜合生菜或糙米飯、5 種全素鮮蔬配菜（如毛豆、酪梨、玉米筍）與和風柚子油醋，美味又無負擔。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">POKE健康餐</p>
+        <p class="footer-text">每日新鮮直送生食級魚類與嫩口舒肥熟食，讓健康成為日常享受。</p>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">首頁</a>
+        <a href="./team.html">主菜</a>
+        <a href="./services.html">配菜</a>
+        <a href="./contact.html">訂購方式</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 poke健康餐. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
