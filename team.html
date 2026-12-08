@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>嚴選主菜菜單｜poke健康餐</title>
+  <meta name="description" content="查看 poke健康餐所有生食級鮮魚與嫩口熟食主菜，含加購價、精準熱量、蛋白質克數與過敏原標示。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-logo">POKE<span>健康餐</span></a>
+      <button class="menu-toggle" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="主要導覽">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link">首頁</a></li>
+          <li><a href="./team.html" class="nav-link active" aria-current="page">主菜</a></li>
+          <li><a href="./services.html" class="nav-link">配菜</a></li>
+          <li><a href="./contact.html" class="nav-link">訂購方式</a></li>
+        </ul>
+        <a href="https://line.me/R/ti/p/@yourpokeid" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta">LINE 立即訂餐</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 頁面標題與計價說明 -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>嚴選主菜菜單</h1>
+        <p class="banner-desc">直接點擊下方主菜卡片即可加入你的健康餐碗（支援單選或雙拼），底部將即時計算總價與熱量。</p>
+        <div class="pricing-callout">
+          <strong>💡 計價方式：</strong>基底＋5 種配菜＋醬汁基本價 <strong>$129 起</strong>，主菜依品項加購 <strong>$55–$85</strong>（可複選雙拼）。
+        </div>
+      </div>
+    </section>
+
+    <!-- 主菜分類篩選與卡片 -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="主菜分類篩選">
+          <button type="button" class="filter-btn active" data-filter="all">全部主菜 (6)</button>
+          <button type="button" class="filter-btn" data-filter="raw">生食級鮮魚 (3)</button>
+          <button type="button" class="filter-btn" data-filter="cooked">嫩口熟食 (3)</button>
+        </div>
+
+        <div class="grid-3" id="dish-grid">
+          <!-- 生食 1 -->
+          <article class="card dish-card selectable-card" data-category="raw" data-group="mains" data-name="挪威生食級鮭魚" data-price="75" data-kcal="165" data-protein="18" tabindex="0" role="button" aria-pressed="false">
+            <div class="card-media">
+              <img src="鮭魚images.jpeg" alt="挪威生食級鮭魚" width="600" height="400">
+              <span class="badge badge-raw">生食級</span>
+              <span class="selected-pill">✓ 已選擇</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h2>挪威生食級鮭魚</h2>
+                <span class="price">+$75</span>
+              </div>
+              <p class="card-desc">油脂豐腴細膩，每日冷鏈直送現切厚塊，入口即化的鮮甜風味。</p>
+              <div class="nutrition-meta">
+                <span>🔥 165 kcal</span>
+                <span>💪 蛋白質 18g</span>
+              </div>
+              <p class="allergen-note">過敏原：魚類</p>
+              <div class="select-status-bar">點擊加入主菜</div>
+            </div>
+          </article>
+
+          <!-- 生食 2 -->
+          <article class="card dish-card selectable-card" data-category="raw" data-group="mains" data-name="東港生食級鮪魚" data-price="75" data-kcal="130" data-protein="21" tabindex="0" role="button" aria-pressed="false">
+            <div class="card-media">
+              <img src="https://placehold.co/600x400/D9534F/FFFFFF?text=%E6%9D%B1%E6%B8%AF%E7%94%9F%E9%A3%9F%E7%B4%9A%E9%AE%AA%E9%AD%9A" alt="東港生食級鮪魚" width="600" height="400">
+              <span class="badge badge-raw">生食級</span>
+              <span class="selected-pill">✓ 已選擇</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h2>東港生食級鮪魚</h2>
+                <span class="price">+$75</span>
+              </div>
+              <p class="card-desc">高蛋白低脂肪的清爽赤身，搭配經典夏威夷醬油與海苔絲最對味。</p>
+              <div class="nutrition-meta">
+                <span>🔥 130 kcal</span>
+                <span>💪 蛋白質 21g</span>
+              </div>
+              <p class="allergen-note">過敏原：魚類</p>
+              <div class="select-status-bar">點擊加入主菜</div>
+            </div>
+          </article>
+
+          <!-- 生食 3 -->
+          <article class="card dish-card selectable-card" data-category="raw" data-group="mains" data-name="北海道生食干貝" data-price="85" data-kcal="95" data-protein="16" tabindex="0" role="button" aria-pressed="false">
+            <div class="card-media">
+              <img src="https://placehold.co/600x400/E8A87C/FFFFFF?text=%E5%8C%97%E6%B5%B7%E9%81%93%E7%94%9F%E9%A3%9F%E5%B9%B2%E8%B2%9D" alt="北海道生食干貝" width="600" height="400">
+              <span class="badge badge-raw">生食級</span>
+              <span class="selected-pill">✓ 已選擇</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h2>北海道生食干貝</h2>
+                <span class="price">+$85</span>
+              </div>
+              <p class="card-desc">微炙表面鎖住鮮甜，口感軟嫩彈牙且熱量極低，輕食首選。</p>
+              <div class="nutrition-meta">
+                <span>🔥 95 kcal</span>
+                <span>💪 蛋白質 16g</span>
+              </div>
+              <p class="allergen-note">過敏原：螺貝類</p>
+              <div class="select-status-bar">點擊加入主菜</div>
+            </div>
+          </article>
+
+          <!-- 熟食 1 -->
+          <article class="card dish-card selectable-card" data-category="cooked" data-group="mains" data-name="舒肥嫩雞胸" data-price="55" data-kcal="125" data-protein="24" tabindex="0" role="button" aria-pressed="false">
+            <div class="card-media">
+              <img src="https://placehold.co/600x400/2E7D5B/FFFFFF?text=%E8%88%92%E8%82%A5%E5%AB%A9%E9%9B%9E%E8%83%B8" alt="舒肥嫩雞胸" width="600" height="400">
+              <span class="badge badge-cooked">嫩口熟食</span>
+              <span class="selected-pill">✓ 已選擇</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h2>舒肥嫩雞胸</h2>
+                <span class="price">+$55</span>
+              </div>
+              <p class="card-desc">低溫真空烹調搭配義式香草微調味，鎖住肉汁完全不乾柴，增肌減脂必點。</p>
+              <div class="nutrition-meta">
+                <span>🔥 125 kcal</span>
+                <span>💪 蛋白質 24g</span>
+              </div>
+              <p class="allergen-note">過敏原：無</p>
+              <div class="select-status-bar">點擊加入主菜</div>
+            </div>
+          </article>
+
+          <!-- 熟食 2 -->
+          <article class="card dish-card selectable-card" data-category="cooked" data-group="mains" data-name="炙燒板腱牛" data-price="85" data-kcal="175" data-protein="20" tabindex="0" role="button" aria-pressed="false">
+            <div class="card-media">
+              <img src="https://placehold.co/600x400/5C4033/FFFFFF?text=%E7%82%99%E7%87%92%E6%9D%BF%E8%85%B1%E7%89%9B" alt="炙燒板腱牛" width="600" height="400">
+              <span class="badge badge-cooked">嫩口熟食</span>
+              <span class="selected-pill">✓ 已選擇</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h2>炙燒板腱牛</h2>
+                <span class="price">+$85</span>
+              </div>
+              <p class="card-desc">七分熟嫩切板腱牛，高溫炙燒帶出迷人焦香，飽足感滿分。</p>
+              <div class="nutrition-meta">
+                <span>🔥 175 kcal</span>
+                <span>💪 蛋白質 20g</span>
+              </div>
+              <p class="allergen-note">過敏原：無</p>
+              <div class="select-status-bar">點擊加入主菜</div>
+            </div>
+          </article>
+
+          <!-- 熟食 3 -->
+          <article class="card dish-card selectable-card" data-category="cooked" data-group="mains" data-name="蒜香鮮蝦" data-price="65" data-kcal="105" data-protein="19" tabindex="0" role="button" aria-pressed="false">
+            <div class="card-media">
+              <img src="https://placehold.co/600x400/F08A5D/FFFFFF?text=%E8%92%9C%E9%A6%99%E9%AE%AE%E8%9D%A6" alt="蒜香鮮蝦" width="600" height="400">
+              <span class="badge badge-cooked">嫩口熟食</span>
+              <span class="selected-pill">✓ 已選擇</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h2>蒜香鮮蝦</h2>
+                <span class="price">+$65</span>
+              </div>
+              <p class="card-desc">貼心去殼去腸泥的彈牙白蝦，淡淡蒜香提味，清爽無負擔。</p>
+              <div class="nutrition-meta">
+                <span>🔥 105 kcal</span>
+                <span>💪 蛋白質 19g</span>
+              </div>
+              <p class="allergen-note">過敏原：甲殼類</p>
+              <div class="select-status-bar">點擊加入主菜</div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta">
+          <a href="./services.html" class="btn btn-primary">下一步：挑選基底、配菜與醬汁 →</a>
+          <a href="./contact.html" class="btn btn-outline">查看我的餐點與訂購方式</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">POKE健康餐</p>
+        <p class="footer-text">每日新鮮直送生食級魚類與嫩口舒肥熟食，讓健康成為日常享受。</p>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">首頁</a>
+        <a href="./team.html">主菜</a>
+        <a href="./services.html">配菜</a>
+        <a href="./contact.html">訂購方式</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 poke健康餐. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
