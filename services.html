@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>基底、配菜與醬汁｜poke健康餐</title>
+  <meta name="description" content="完整公開 poke健康餐所有基底、精選配菜、低卡醬汁與撒料熱量表，方便自由搭配與飲控計算。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-logo">POKE<span>健康餐</span></a>
+      <button class="menu-toggle" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="主要導覽">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link">首頁</a></li>
+          <li><a href="./team.html" class="nav-link">主菜</a></li>
+          <li><a href="./services.html" class="nav-link active" aria-current="page">配菜</a></li>
+          <li><a href="./contact.html" class="nav-link">訂購方式</a></li>
+        </ul>
+        <a href="https://line.me/R/ti/p/@yourpokeid" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta">LINE 立即訂餐</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>自由搭配：基底、配菜與醬汁</h1>
+        <p class="banner-desc">直接點擊卡片選取你的配料！基本價 $129 包含：1 種基底＋5 種精選配菜＋1 種獨家醬汁＋1 種風味撒料。</p>
+      </div>
+    </section>
+
+    <!-- 1. 基底 -->
+    <section class="section">
+      <div class="container">
+        <div class="category-heading">
+          <h2>1. 基底 (Base) <span>單選 1 種</span></h2>
+        </div>
+        <div class="grid-4">
+          <article class="card item-card selectable-card" data-group="base" data-name="綜合生菜" data-price="0" data-kcal="25" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>綜合生菜</h3>
+            <p class="item-kcal">25 kcal</p>
+            <div class="tag-group"><span class="tag tag-low">超低卡</span><span class="tag tag-vegan">全素</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="base" data-name="一半飯一半菜" data-price="0" data-kcal="145" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>一半飯一半菜</h3>
+            <p class="item-kcal">145 kcal</p>
+            <div class="tag-group"><span class="tag tag-popular">人氣首選</span><span class="tag tag-vegan">全素</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="base" data-name="台灣糙米飯" data-price="0" data-kcal="230" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>台灣糙米飯</h3>
+            <p class="item-kcal">230 kcal</p>
+            <div class="tag-group"><span class="tag tag-low">高纖維</span><span class="tag tag-vegan">全素</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="base" data-name="日式微酸醋飯" data-price="0" data-kcal="265" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>日式微酸醋飯</h3>
+            <p class="item-kcal">265 kcal</p>
+            <div class="tag-group"><span class="tag tag-vegan">全素</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 精選配菜 -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="category-heading">
+          <h2>2. 精選配菜 (Sides) <span>可多選，最多 5 種（已選 <strong id="sides-count">0</strong>/5）</span></h2>
+        </div>
+        <div class="grid-4">
+          <article class="card item-card selectable-card" data-group="sides" data-name="新鮮酪梨" data-price="20" data-kcal="80" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>新鮮酪梨（+$20）</h3>
+            <p class="item-kcal">80 kcal</p>
+            <div class="tag-group"><span class="tag tag-popular">優質好油</span><span class="tag tag-vegan">全素</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="sides" data-name="毛豆仁" data-price="0" data-kcal="55" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>毛豆仁</h3>
+            <p class="item-kcal">55 kcal</p>
+            <div class="tag-group"><span class="tag tag-low">植物蛋白</span><span class="tag tag-vegan">全素</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="sides" data-name="日式玉子燒" data-price="0" data-kcal="75" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>日式玉子燒</h3>
+            <p class="item-kcal">75 kcal</p>
+            <div class="tag-group"><span class="tag tag-allergen">含蛋</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="sides" data-name="半熟溏心蛋" data-price="0" data-kcal="70" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>半熟溏心蛋</h3>
+            <p class="item-kcal">70 kcal</p>
+            <div class="tag-group"><span class="tag tag-allergen">含蛋</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="sides" data-name="和風海帶芽" data-price="0" data-kcal="15" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>和風海帶芽</h3>
+            <p class="item-kcal">15 kcal</p>
+            <div class="tag-group"><span class="tag tag-low">低卡</span><span class="tag tag-vegan">全素</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="sides" data-name="鮮甜玉米筍" data-price="0" data-kcal="20" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>鮮甜玉米筍</h3>
+            <p class="item-kcal">20 kcal</p>
+            <div class="tag-group"><span class="tag tag-low">低卡</span><span class="tag tag-vegan">全素</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="sides" data-name="聖女小番茄" data-price="0" data-kcal="18" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>聖女小番茄</h3>
+            <p class="item-kcal">18 kcal</p>
+            <div class="tag-group"><span class="tag tag-low">低卡</span><span class="tag tag-vegan">全素</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="sides" data-name="冰鎮紫洋蔥" data-price="0" data-kcal="12" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>冰鎮紫洋蔥</h3>
+            <p class="item-kcal">12 kcal</p>
+            <div class="tag-group"><span class="tag tag-low">清爽解膩</span><span class="tag tag-vegan">全素</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 獨家低卡醬汁 & 4. 風味撒料 -->
+    <section class="section">
+      <div class="container">
+        <div class="category-heading">
+          <h2>3. 獨家低卡醬汁 (Sauce) <span>單選 1 種，可客製分裝</span></h2>
+        </div>
+        <div class="grid-4">
+          <article class="card item-card selectable-card" data-group="sauce" data-name="和風柚子油醋" data-price="0" data-kcal="35" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>和風柚子油醋</h3>
+            <p class="item-kcal">35 kcal</p>
+            <div class="tag-group"><span class="tag tag-low">最低卡</span><span class="tag tag-vegan">全素</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="sauce" data-name="經典夏威夷醬油" data-price="0" data-kcal="45" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>經典夏威夷醬油</h3>
+            <p class="item-kcal">45 kcal</p>
+            <div class="tag-group"><span class="tag tag-popular">生魚絕配</span><span class="tag tag-allergen">含大豆/小麥</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="sauce" data-name="特調胡麻優格" data-price="0" data-kcal="65" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>特調胡麻優格</h3>
+            <p class="item-kcal">65 kcal</p>
+            <div class="tag-group"><span class="tag tag-allergen">含芝麻/奶</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="sauce" data-name="微辣明太子美乃滋" data-price="0" data-kcal="95" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>微辣明太子美乃滋</h3>
+            <p class="item-kcal">95 kcal</p>
+            <div class="tag-group"><span class="tag tag-allergen">含蛋/魚卵</span></div>
+          </article>
+        </div>
+
+        <div class="category-heading spacing-top">
+          <h2>4. 風味撒料 (Toppings) <span>單選 1 種</span></h2>
+        </div>
+        <div class="grid-4">
+          <article class="card item-card selectable-card" data-group="topping" data-name="切絲海苔" data-price="0" data-kcal="5" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>切絲海苔</h3>
+            <p class="item-kcal">5 kcal</p>
+            <div class="tag-group"><span class="tag tag-vegan">全素</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="topping" data-name="焙煎白芝麻" data-price="0" data-kcal="25" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>焙煎白芝麻</h3>
+            <p class="item-kcal">25 kcal</p>
+            <div class="tag-group"><span class="tag tag-allergen">含芝麻</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="topping" data-name="酥脆蒜片" data-price="0" data-kcal="30" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>酥脆蒜片</h3>
+            <p class="item-kcal">30 kcal</p>
+            <div class="tag-group"><span class="tag tag-popular">香氣十足</span></div>
+          </article>
+          <article class="card item-card selectable-card" data-group="topping" data-name="綜合堅果碎" data-price="0" data-kcal="45" tabindex="0" role="button" aria-pressed="false">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <h3>綜合堅果碎</h3>
+            <p class="item-kcal">45 kcal</p>
+            <div class="tag-group"><span class="tag tag-allergen">含堅果</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 熱量搭配建議 -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>營養熱量搭配範例</h2>
+          <p>依照你的今日飲食目標，快速參考最合適的組合方式</p>
+        </div>
+        <div class="grid-2">
+          <article class="card combo-card">
+            <span class="badge badge-cooked">減脂輕盈組合｜&lt; 450 kcal</span>
+            <h3>清爽零負擔推薦</h3>
+            <ul class="combo-list">
+              <li><strong>基底：</strong>綜合生菜（25 kcal）</li>
+              <li><strong>主菜：</strong>舒肥嫩雞胸（125 kcal）</li>
+              <li><strong>配菜：</strong>毛豆＋溏心蛋＋海帶芽＋玉米筍＋小番茄（178 kcal）</li>
+              <li><strong>醬汁與撒料：</strong>和風柚子油醋＋海苔絲（40 kcal）</li>
+            </ul>
+            <p class="combo-total">總計約 <strong>368 kcal</strong>｜總價 <strong>$184</strong></p>
+          </article>
+
+          <article class="card combo-card">
+            <span class="badge badge-raw">飽足均衡組合｜約 600 kcal</span>
+            <h3>運動後與午餐推薦</h3>
+            <ul class="combo-list">
+              <li><strong>基底：</strong>一半飯一半菜（145 kcal）</li>
+              <li><strong>主菜：</strong>挪威生食鮭魚（165 kcal）</li>
+              <li><strong>配菜：</strong>酪梨＋毛豆＋玉子燒＋海帶芽＋紫洋蔥（237 kcal）</li>
+              <li><strong>醬汁與撒料：</strong>經典夏威夷醬油＋白芝麻（70 kcal）</li>
+            </ul>
+            <p class="combo-total">總計約 <strong>617 kcal</strong>｜總價 <strong>$224</strong></p>
+          </article>
+        </div>
+
+        <div class="section-cta">
+          <a href="./team.html" class="btn btn-outline">← 回去加選主菜</a>
+          <a href="./contact.html" class="btn btn-primary">選好了！前往訂購方式 →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">POKE健康餐</p>
+        <p class="footer-text">每日新鮮直送生食級魚類與嫩口舒肥熟食，讓健康成為日常享受。</p>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">首頁</a>
+        <a href="./team.html">主菜</a>
+        <a href="./services.html">配菜</a>
+        <a href="./contact.html">訂購方式</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 poke健康餐. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
